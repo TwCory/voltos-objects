@@ -1,0 +1,4 @@
+
+struct ipc_namespace {
+
+};

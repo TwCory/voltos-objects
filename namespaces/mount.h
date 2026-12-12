@@ -1,0 +1,4 @@
+
+struct mount_namespace {
+
+};
