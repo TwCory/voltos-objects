@@ -1,5 +1,4 @@
-/* AF_NETROM */
 
-struct sockaddr_netrom {
-	__kernel_sa_family_t snetrom_family;
+struct sockaddr_nr {
+	__kernel_sa_family_t snr_family;
 };

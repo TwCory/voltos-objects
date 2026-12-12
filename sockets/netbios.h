@@ -1,5 +1,4 @@
-/* AF_NETBIOS */
 
-struct sockaddr_netbios {
-	__kernel_sa_family_t snetbios_family;
+struct sockaddr_nb {
+	__kernel_sa_family_t snb_family;
 };

@@ -1,5 +1,4 @@
-/* AF_PHONET */
 
-struct sockaddr_phonet {
-	__kernel_sa_family_t sphonet_family;
+struct sockaddr_pn {
+	__kernel_sa_family_t spn_family;
 };

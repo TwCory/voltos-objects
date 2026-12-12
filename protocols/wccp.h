@@ -1,1 +1,0 @@
-/* Web Cache Coordination Protocol */

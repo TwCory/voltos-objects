@@ -1,4 +1,3 @@
-/* AF_DECNET */
 
 struct dn_naddr {
 

@@ -1,5 +1,8 @@
-/* AF_ECONET */
 
-struct sockaddr_econet {
-	__kernel_sa_family_t seconet_family;
+struct ec_addr {
+
+};
+
+struct sockaddr_ec {
+	__kernel_sa_family_t sec_family;
 };

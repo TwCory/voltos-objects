@@ -1,1 +1,0 @@
-/* Management Component Transport Protocol */

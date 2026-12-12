@@ -1,5 +1,4 @@
-/* AF_WANPIPE */
 
-struct sockaddr_wanpipe {
-	__kernel_sa_family_t swanpipe_family;
+struct sockaddr_wp {
+	__kernel_sa_family_t swp_family;
 };

@@ -1,1 +1,0 @@
-/* Encapsulated Remote Switched Port Analyzer */

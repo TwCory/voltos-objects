@@ -1,1 +1,0 @@
-/* Secure Socket Tunneling Protocol */

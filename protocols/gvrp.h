@@ -1,1 +1,0 @@
-/* Generic VLAN Registration Protocol */

@@ -1,1 +1,0 @@
-/* Gigabit Home Networking */

@@ -1,1 +1,0 @@
-/* Terminal ID Address Resolution Protocol */
