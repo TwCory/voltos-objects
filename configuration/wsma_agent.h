@@ -1,0 +1,4 @@
+
+struct wsma_agent {
+
+};

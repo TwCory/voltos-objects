@@ -1,0 +1,3 @@
+struct aaa_user {
+
+};

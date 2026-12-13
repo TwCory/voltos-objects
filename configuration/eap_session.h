@@ -1,0 +1,4 @@
+
+struct eap_session {
+
+};

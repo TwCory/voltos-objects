@@ -1,0 +1,4 @@
+
+struct vpdn_domain {
+
+};
