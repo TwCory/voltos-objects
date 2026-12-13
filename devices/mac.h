@@ -1,0 +1,4 @@
+
+struct mac_device {
+
+};

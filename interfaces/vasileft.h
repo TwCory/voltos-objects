@@ -1,0 +1,4 @@
+
+struct vasil_interface {
+
+};

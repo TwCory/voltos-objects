@@ -1,0 +1,4 @@
+
+struct counter_device {
+
+};

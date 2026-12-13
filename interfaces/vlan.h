@@ -1,0 +1,4 @@
+
+struct vlan_interface {
+
+};

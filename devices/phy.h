@@ -1,0 +1,4 @@
+
+struct phy_device {
+
+};

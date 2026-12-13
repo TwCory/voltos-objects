@@ -1,0 +1,4 @@
+
+struct acpi_device {
+
+};

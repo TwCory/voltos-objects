@@ -1,0 +1,4 @@
+
+struct wwan_device {
+
+};

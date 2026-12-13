@@ -1,0 +1,4 @@
+
+struct arcnet_interface {
+
+};

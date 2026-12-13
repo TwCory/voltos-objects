@@ -1,0 +1,4 @@
+
+struct ripng_router {
+
+};

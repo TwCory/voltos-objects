@@ -1,0 +1,5 @@
+
+enum {
+	CLNS_ADJ_TYPE_ES,
+	CLNS_ADJ_TYPE_IS,
+};

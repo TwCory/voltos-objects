@@ -1,0 +1,4 @@
+
+struct uio_device {
+
+};

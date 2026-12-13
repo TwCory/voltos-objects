@@ -1,0 +1,13 @@
+
+#define PROMPT_CONFIG			"(config)# "
+#define PROMPT_CONFIG_BBA_GROUP		"(config-bba-group)# "
+#define PROMPT_CONFIG_CLASS_MAP		"(config-class-map)# "
+#define PROMPT_CONFIG_IF		"(config-if)# "
+#define PROMPT_CONFIG_IF_RANGE		"(config-if-range)# "
+#define PROMPT_CONFIG_IPHC_PROFILE	"(config-iphc-profile)# "
+#define PROMPT_CONFIG_ROUTE_MAP		"(config-route-map)# "
+#define PROMPT_CONFIG_ROUTER		"(config-router)# "
+#define PROMPT_CONFIG_ROUTER_AF		"(config-router-af)# "
+#define PROMPT_CONFIG_SUBIF		"(config-subif)# "
+#define PROMPT_CONFIG_VLAN		"(config-vlan)# "
+#define PROMPT_CONFIG_VRF		"(config-vrf)# "

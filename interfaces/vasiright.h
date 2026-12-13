@@ -1,0 +1,4 @@
+
+struct vasir_interface {
+
+};

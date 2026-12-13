@@ -1,0 +1,4 @@
+
+struct dmi_device {
+
+};

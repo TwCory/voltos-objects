@@ -1,0 +1,4 @@
+
+struct rip_router {
+
+};

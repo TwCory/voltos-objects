@@ -1,0 +1,6 @@
+
+#define AWRR_QUEUE_NAME_SIZE		(32)
+
+enum {
+	AWRR_QUEUE_TYPE_DSCP,
+};

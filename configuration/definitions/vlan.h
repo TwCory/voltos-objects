@@ -1,0 +1,8 @@
+
+#define VLAN_NAME_SIZE		(32)
+#define VLAN_GROUP_NAME_SIZE	(32)
+
+enum {
+	VLAN_STATE_SUSPENDED,
+	VLAN_STATE_ACTIVE,
+};

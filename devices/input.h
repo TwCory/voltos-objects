@@ -1,0 +1,4 @@
+
+struct input_device {
+
+};

@@ -1,0 +1,4 @@
+
+struct wpan_interface {
+
+};

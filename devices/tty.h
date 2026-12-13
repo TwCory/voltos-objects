@@ -1,0 +1,4 @@
+
+struct tty_device {
+
+};

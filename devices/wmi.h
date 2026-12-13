@@ -1,0 +1,4 @@
+
+struct wmi_device {
+
+};

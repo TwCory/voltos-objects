@@ -1,0 +1,4 @@
+
+struct vty_device {
+
+};

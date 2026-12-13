@@ -1,0 +1,4 @@
+
+struct vtemplate_interface {
+
+};

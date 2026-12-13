@@ -1,0 +1,4 @@
+
+struct vcan_interface {
+
+};

@@ -1,0 +1,4 @@
+
+struct isis_router {
+
+};

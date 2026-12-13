@@ -1,0 +1,4 @@
+
+struct tailscale_interface {
+
+};

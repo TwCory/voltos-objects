@@ -1,0 +1,4 @@
+
+struct console_device {
+
+};

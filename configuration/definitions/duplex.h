@@ -1,0 +1,7 @@
+
+/* Duplex Modes */
+enum {
+	DUPLEX_MODE_HALF,
+	DUPLEX_MODE_FULL,
+	DUPLEX_MODE_AUTO,
+};

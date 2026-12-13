@@ -1,0 +1,4 @@
+
+struct clock_device {
+
+};

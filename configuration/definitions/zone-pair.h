@@ -1,0 +1,5 @@
+#define ZONE_PAIR_NAME_SIZE	(32)
+
+enum {
+	ZONE_PAIR_TYPE_SECURITY,
+};

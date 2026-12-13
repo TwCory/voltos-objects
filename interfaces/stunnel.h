@@ -1,0 +1,4 @@
+
+struct stunnel_interface {
+
+};

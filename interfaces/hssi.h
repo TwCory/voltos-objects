@@ -1,0 +1,4 @@
+
+struct hssi_interface {
+
+};

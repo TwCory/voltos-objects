@@ -1,0 +1,4 @@
+
+struct parallel_interface {
+
+};

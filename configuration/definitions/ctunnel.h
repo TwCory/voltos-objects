@@ -1,0 +1,5 @@
+
+enum {
+	CTUNNEL_MODE_DEFAULT,
+	CTUNNEL_MODE_GRE,
+};
