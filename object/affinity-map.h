@@ -1,0 +1,3 @@
+struct affinity_map {
+
+};

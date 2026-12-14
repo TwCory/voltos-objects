@@ -1,0 +1,3 @@
+struct admin_group {
+
+};
