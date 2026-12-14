@@ -1,4 +1,4 @@
 
-struct vlan_interface {
+struct {
 
 };

@@ -1,4 +1,4 @@
 
-struct wlc_interface {
+struct WLAN_Controller {
 
 };

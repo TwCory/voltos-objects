@@ -1,0 +1,4 @@
+
+struct keymap {
+	int name;
+};

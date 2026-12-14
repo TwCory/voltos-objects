@@ -1,4 +1,4 @@
 
-struct anc_interface {
+struct AppNav_Compress {
 
 };

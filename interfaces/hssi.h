@@ -1,4 +1,4 @@
 
-struct hssi_interface {
+struct HSSI {
 
 };

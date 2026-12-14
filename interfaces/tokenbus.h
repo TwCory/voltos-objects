@@ -1,4 +1,4 @@
 
-struct tb_interface {
-
+struct {
+	int mac_address;
 };

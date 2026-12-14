@@ -1,4 +1,4 @@
 
-struct at_interface {
+struct AppleTalk {
 
 };

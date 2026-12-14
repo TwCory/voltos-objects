@@ -1,4 +1,4 @@
 
-struct fddi_interface {
-
+struct {
+	int mac_address;
 };

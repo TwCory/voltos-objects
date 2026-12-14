@@ -1,4 +1,4 @@
 
-struct veth_interface {
-
+struct {
+	int mac_address;
 };

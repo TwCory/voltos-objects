@@ -1,0 +1,4 @@
+
+struct device {
+	int name;
+};

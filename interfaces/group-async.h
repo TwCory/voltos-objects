@@ -1,4 +1,4 @@
 
-struct grp_async_interface {
+struct Group_Async {
 
 };

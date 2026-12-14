@@ -1,4 +1,4 @@
 
-struct bdi_interface {
+struct BDI {
 
 };

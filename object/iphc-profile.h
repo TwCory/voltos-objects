@@ -1,3 +1,5 @@
-struct iphc_profile {
 
+struct iphc_profile {
+	int name;
+	int type;
 };

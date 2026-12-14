@@ -1,4 +1,4 @@
 
-struct arcnet_interface {
+struct ARCnet {
 
 };

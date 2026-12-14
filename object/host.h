@@ -1,0 +1,4 @@
+
+struct host {
+	int name;
+};

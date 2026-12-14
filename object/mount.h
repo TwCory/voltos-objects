@@ -1,0 +1,4 @@
+
+struct mount {
+	int name;
+};

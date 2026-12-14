@@ -1,4 +1,4 @@
 
-struct atm_acr_interface {
+struct ATM_ACR {
 
 };

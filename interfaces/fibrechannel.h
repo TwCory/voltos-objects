@@ -1,4 +1,4 @@
 
-struct fc_interface {
+struct FibreChannel {
 
 };

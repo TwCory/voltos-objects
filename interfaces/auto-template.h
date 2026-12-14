@@ -1,0 +1,4 @@
+
+struct Auto_Template {
+
+};

@@ -1,4 +1,4 @@
 
-struct wifi_interface {
+struct Wi_Fi {
 
 };

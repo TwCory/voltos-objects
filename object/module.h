@@ -1,0 +1,4 @@
+
+struct module {
+	int name;
+};

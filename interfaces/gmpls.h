@@ -1,4 +1,4 @@
 
-struct gmpls_interface {
+struct GMPLS {
 
 };

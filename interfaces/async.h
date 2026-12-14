@@ -1,4 +1,4 @@
 
-struct async_interface {
+struct Async {
 
 };

@@ -1,0 +1,4 @@
+
+struct process {
+	int name;
+};

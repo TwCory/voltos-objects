@@ -1,4 +1,4 @@
 
-struct zt_interface {
+struct {
 
 };

@@ -1,4 +1,4 @@
 
-struct tr_interface {
-
+struct {
+	int mac_address;
 };

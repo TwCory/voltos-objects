@@ -1,0 +1,4 @@
+
+struct vfi {
+	int name;
+};

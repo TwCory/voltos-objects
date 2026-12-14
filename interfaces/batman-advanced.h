@@ -1,4 +1,4 @@
 
-struct batadv_interface {
+struct BATMAN_Advanced {
 
 };

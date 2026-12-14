@@ -1,4 +1,4 @@
 
-struct bt_interface {
+struct Bluetooth {
 
 };

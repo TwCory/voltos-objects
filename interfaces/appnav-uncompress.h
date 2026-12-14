@@ -1,4 +1,4 @@
 
-struct anuc_interface {
+struct AppNav_UnCompress {
 
 };

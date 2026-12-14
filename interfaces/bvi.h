@@ -1,4 +1,4 @@
 
-struct bvi_interface {
+struct BVI {
 
 };

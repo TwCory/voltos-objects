@@ -1,4 +1,4 @@
 
-struct hippi_interface {
+struct HIPPI {
 
 };

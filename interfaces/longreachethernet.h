@@ -1,4 +1,4 @@
 
-struct lre_interface {
-
+struct {
+	int mac_address;
 };
