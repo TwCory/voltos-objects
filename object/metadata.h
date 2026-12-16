@@ -1,4 +1,4 @@
 
 struct metadata {
-
+	int type;
 };

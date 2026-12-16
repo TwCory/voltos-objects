@@ -1,4 +1,0 @@
-
-struct allow_list {
-
-};

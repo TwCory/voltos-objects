@@ -1,4 +1,0 @@
-
-struct bridge_group {
-
-};

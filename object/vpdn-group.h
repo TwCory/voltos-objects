@@ -1,4 +1,0 @@
-
-struct vpdn_group {
-
-};

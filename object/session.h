@@ -1,4 +1,4 @@
 
 struct session {
-
+	int id;
 };

@@ -1,4 +1,4 @@
 
 struct controller {
-
+	int name;
 };

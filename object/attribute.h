@@ -1,4 +1,4 @@
 
 struct attribute {
-
+	int name;
 };

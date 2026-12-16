@@ -1,4 +1,4 @@
 
 struct ttycap {
-
+	int name;
 };

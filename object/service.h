@@ -1,4 +1,4 @@
 
 struct service {
-
+	int name;
 };

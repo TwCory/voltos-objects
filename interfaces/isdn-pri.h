@@ -1,4 +1,17 @@
 
-struct isdn_pri_interface {
+#define IF_PREFIX	"ISDN-PRI"
+#define IF_HELP		""
 
+struct {
+	int backup;
+	int bandwidth;
+
+	int delay;
+	int description;
+
+	int mtu;
+
+	int reliability;
+
+	int shutdown;
 };

@@ -1,4 +1,4 @@
 
 struct idb {
-
+	int index;
 };

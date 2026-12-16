@@ -1,4 +1,0 @@
-
-struct dialer_list {
-
-};

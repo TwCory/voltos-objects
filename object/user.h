@@ -1,4 +1,4 @@
 
 struct user {
-
+	int id;
 };

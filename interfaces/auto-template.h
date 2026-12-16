@@ -1,4 +1,17 @@
 
-struct Auto_Template {
+#define IF_PREFIX	"Auto-Template"
+#define IF_HELP		""
 
+struct {
+	int backup;
+	int bandwidth;
+
+	int delay;
+	int description;
+
+	int mtu;
+
+	int reliability;
+
+	int shutdown;
 };

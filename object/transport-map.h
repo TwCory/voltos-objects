@@ -1,4 +1,0 @@
-
-struct transport_map {
-
-};

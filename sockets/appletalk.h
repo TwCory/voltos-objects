@@ -8,3 +8,9 @@ struct sockaddr_at {
 	__kernel_sa_family_t 	sat_family;
 	struct at_addr 		sat_addr;
 };
+
+struct at_netrange {
+	__u8 			nr_phase;
+	__net16 		nr_firstnet;
+	__net16 		nr_lastnet;
+};

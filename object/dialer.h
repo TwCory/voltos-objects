@@ -1,4 +1,4 @@
 
 struct dialer {
-
+	int id;
 };

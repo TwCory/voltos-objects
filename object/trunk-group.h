@@ -1,4 +1,0 @@
-
-struct trunk_group {
-
-};

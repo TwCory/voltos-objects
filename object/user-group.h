@@ -1,4 +1,0 @@
-
-struct user_group {
-
-};

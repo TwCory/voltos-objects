@@ -1,4 +1,0 @@
-
-struct access_list {
-
-};

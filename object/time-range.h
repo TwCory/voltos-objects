@@ -1,4 +1,0 @@
-
-struct time_range {
-
-};

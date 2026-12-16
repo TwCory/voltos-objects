@@ -1,4 +1,0 @@
-
-struct alarm_trigger {
-
-};

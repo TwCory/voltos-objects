@@ -1,0 +1,4 @@
+
+struct vty {
+	int id;
+};
