@@ -1,0 +1,4 @@
+
+struct dhcp_binding {
+
+};

@@ -1,0 +1,4 @@
+
+struct depi_session {
+
+};

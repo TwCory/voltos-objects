@@ -1,0 +1,4 @@
+
+struct trunk {
+	int name;
+};

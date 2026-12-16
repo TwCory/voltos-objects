@@ -1,0 +1,4 @@
+
+struct aodv_interface {
+
+};

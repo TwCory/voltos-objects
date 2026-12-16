@@ -1,0 +1,4 @@
+
+struct diameter_interface {
+
+};

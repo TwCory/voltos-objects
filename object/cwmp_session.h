@@ -1,0 +1,4 @@
+
+struct cwmp_session {
+
+};

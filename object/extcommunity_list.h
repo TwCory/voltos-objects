@@ -1,0 +1,4 @@
+
+struct extcommunity_list {
+
+};

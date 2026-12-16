@@ -1,0 +1,4 @@
+
+struct community_list {
+
+};
