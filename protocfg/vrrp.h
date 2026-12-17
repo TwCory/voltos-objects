@@ -1,0 +1,2 @@
+
+struct vrrp_interface;

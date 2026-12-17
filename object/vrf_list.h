@@ -1,4 +1,6 @@
 
+#define VRF_LIST_NAME_SIZE	(16)
+
 struct vrf_list {
-	int name;
+	const char name[VRF_LIST_NAME_SIZE];
 };

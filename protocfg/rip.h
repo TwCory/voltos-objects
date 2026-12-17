@@ -1,0 +1,5 @@
+
+struct rip_interface;
+struct rip_neighbour;
+struct rip_offset_list;
+struct rip_route;

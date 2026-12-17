@@ -1,4 +1,3 @@
 
-struct babel_router {
-
-};
+struct babel_interface;
+struct babel_route;

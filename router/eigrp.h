@@ -1,4 +1,3 @@
 
-struct eigrp_router {
-
-};
+struct eigrp_interface;
+struct eigrp_route;

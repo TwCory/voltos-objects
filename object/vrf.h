@@ -1,5 +1,6 @@
 
+#define VRF_NAME_SIZE	(16)
+
 struct vrf {
-	int name;
-	int id;
+	const char name[VRF_NAME_SIZE];
 };

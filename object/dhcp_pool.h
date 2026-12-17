@@ -1,4 +1,6 @@
 
+#define DHCP_POOL_NAME_SIZE	(16)
+
 struct dhcp_pool {
-	int name;
+	const char name[DHCP_POOL_NAME_SIZE];
 };

@@ -1,0 +1,4 @@
+
+struct xtagatm_vc {
+
+};

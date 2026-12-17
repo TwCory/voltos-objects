@@ -1,0 +1,4 @@
+
+struct facility_alarm {
+
+};

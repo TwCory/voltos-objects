@@ -1,5 +1,6 @@
 
+#define ZONE_NAME_SIZE	(16)
+
 struct zone {
-	int name;
-	int type;
+	const char name[ZONE_NAME_SIZE];
 };

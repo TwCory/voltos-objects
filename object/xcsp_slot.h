@@ -1,0 +1,4 @@
+
+struct xcsp_slot {
+
+};

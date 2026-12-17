@@ -1,0 +1,4 @@
+
+struct igmp_group {
+
+};

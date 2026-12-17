@@ -1,0 +1,4 @@
+
+struct ospf_area {
+
+};

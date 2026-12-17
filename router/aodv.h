@@ -1,4 +1,3 @@
 
-struct aodv_router {
-
-};
+struct aodv_interface;
+struct aodv_route;

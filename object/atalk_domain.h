@@ -1,4 +1,6 @@
 
+#define ATALK_DOMAIN_NAME_SIZE	(16)
+
 struct atalk_domain {
-	int name;
+	const char name[ATALK_DOMAIN_NAME_SIZE];
 };

@@ -1,4 +1,3 @@
 
-struct bgp_router {
-
-};
+struct bgp_interface;
+struct bgp_route;

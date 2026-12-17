@@ -1,4 +1,3 @@
 
-struct batadv_router {
-
-};
+struct batadv_interface;
+struct batadv_route;
