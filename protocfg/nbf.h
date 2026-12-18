@@ -1,0 +1,2 @@
+
+struct nbf_session;

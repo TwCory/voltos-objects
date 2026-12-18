@@ -1,6 +1,8 @@
 
-struct bt_addr {
+#define BT_ADDR_LEN		(6)
 
+struct bt_addr {
+	unsigned char		s_addr[BT_ADDR_LEN];
 };
 
 struct sockaddr_bt {

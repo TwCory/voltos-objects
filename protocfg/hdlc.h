@@ -1,0 +1,2 @@
+
+struct hdlc_interface;

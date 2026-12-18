@@ -1,0 +1,2 @@
+
+struct object_group;

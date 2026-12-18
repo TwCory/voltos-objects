@@ -1,0 +1,2 @@
+
+struct dmvpn_attribute;

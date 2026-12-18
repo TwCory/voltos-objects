@@ -1,6 +1,8 @@
 
-struct x25_addr {
+#define X25_ADDR_LEN		(16)
 
+struct x25_addr {
+	char 			s_addr[X25_ADDR_LEN];
 };
 
 struct sockaddr_x25 {

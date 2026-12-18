@@ -1,0 +1,2 @@
+
+struct bsc_charset;
