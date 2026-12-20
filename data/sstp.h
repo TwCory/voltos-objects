@@ -1,0 +1,2 @@
+
+struct sstp_tunnel;

@@ -1,0 +1,2 @@
+
+struct rcmd_event;

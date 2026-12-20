@@ -1,0 +1,2 @@
+
+struct beep_profile;

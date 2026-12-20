@@ -1,0 +1,2 @@
+
+struct wg_tunnel;

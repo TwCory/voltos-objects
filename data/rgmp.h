@@ -1,0 +1,2 @@
+
+struct rgmp_interface;

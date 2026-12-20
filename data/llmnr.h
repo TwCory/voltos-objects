@@ -1,0 +1,2 @@
+
+struct llmnr_event;

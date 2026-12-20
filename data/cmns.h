@@ -1,0 +1,2 @@
+
+struct cmns_interface;

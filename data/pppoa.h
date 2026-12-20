@@ -1,0 +1,2 @@
+
+struct pppoa_session;
