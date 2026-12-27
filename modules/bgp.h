@@ -1,0 +1,2 @@
+
+struct bgp_route;

@@ -1,0 +1,56 @@
+CMD("address-family");
+
+CMD("bgp additional-paths");
+CMD("bgp advertise-best-external");
+CMD("bgp aggregate-timer");
+CMD("bgp always-compare-med");
+CMD("bgp as-notation");
+CMD("bgp best-path");
+CMD("bgp client-to-client");
+CMD("bgp cluster-id");
+CMD("bgp confederation");
+CMD("bgp consistency-checker");
+CMD("bgp dampening");
+CMD("bgp default");
+CMD("bgp deterministic-med");
+CMD("bgp dmz-link-bandwidth");
+CMD("bgp enforce-first-as");
+CMD("bgp enhanced-error");
+CMD("bgp fast-external-failover");
+CMD("bgp graceful-restart");
+CMD("bgp inject-map");
+CMD("bgp listen");
+CMD("bgp log-neighbour-changes");
+CMD("bgp max-as-limit");
+CMD("bgp mpls-local-label");
+CMD("bgp next-hop");
+CMD("bgp no-peer-up-delay");
+CMD("bgp recursion");
+CMD("bgp refresh");
+CMD("bgp regex");
+CMD("bgp route-map");
+CMD("bgp router-id");
+CMD("bgp rpki server");
+CMD("bgp rr-group");
+CMD("bgp scan-time");
+CMD("bgp slow-peer");
+CMD("bgp soft-reconfig-backup");
+CMD("bgp sso");
+CMD("bgp suppress-inactive");
+CMD("bgp tid");
+CMD("bgp transport");
+CMD("bgp update-delay");
+CMD("bgp update-group");
+CMD("bgp upgrade-cli");
+
+CMD("ip as-path access-list");
+CMD("ip bgp-community new-format");
+CMD("ip community-list");
+CMD("ip ext-community-list");
+CMD("ip large-community-list");
+
+CMD("router bgp");
+
+CMD("show bgp");
+CMD("show ip bgp");
+CMD("show ipv6 bgp");

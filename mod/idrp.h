@@ -1,0 +1,2 @@
+
+CMD("show idrp");

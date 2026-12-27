@@ -1,0 +1,31 @@
+CMD("debug aaa");
+
+CMD("aaa accounting");
+CMD("aaa attribute");
+CMD("aaa authentication");
+CMD("aaa authorization");
+CMD("aaa cache");
+CMD("aaa common-criteria");
+CMD("aaa configuration");
+CMD("aaa dnis");
+CMD("aaa group");
+CMD("aaa intercept");
+CMD("aaa local");
+CMD("aaa max-sessions");
+CMD("aaa memory");
+CMD("aaa nas");
+CMD("aaa new-model");
+CMD("aaa password");
+CMD("aaa pod server");
+CMD("aaa preauth");
+CMD("aaa processes");
+CMD("aaa route download");
+CMD("aaa server");
+CMD("aaa service-profile");
+CMD("aaa session-id");
+CMD("aaa session-mib");
+CMD("aaa traceback");
+CMD("aaa user");
+CMD("aaa username");
+
+CMD("show aaa");

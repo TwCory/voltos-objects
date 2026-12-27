@@ -1,0 +1,6 @@
+// Next-Hop Type
+enum {
+	COFP_NH_TYPE_ADDRESS,
+	COFP_NH_TYPE_ATTACHED,
+	COFP_NH_TYPE_RECEIVE,
+};

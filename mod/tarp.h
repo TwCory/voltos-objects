@@ -1,0 +1,34 @@
+
+CMD("tarp allow-caching");
+CMD("tarp arp-request-timer");
+CMD("tarp blacklist-adjacency");
+CMD("tarp cache-timer");
+CMD("tarp enable");
+CMD("tarp global-propagate");
+CMD("tarp ldb-timer");
+CMD("tarp lifetime");
+CMD("tarp map");
+CMD("tarp nsel-type");
+CMD("tarp originate");
+CMD("tarp post-t2-response-timer");
+CMD("tarp propagate");
+CMD("tarp protocol-type");
+CMD("tarp query");
+CMD("tarp resolve");
+CMD("tarp route-static");
+CMD("tarp run");
+CMD("tarp sequence-number");
+CMD("tarp t1-response-timer");
+CMD("tarp t2-response-timer");
+CMD("tarp tid");
+CMD("tarp urc");
+
+CMD("show tarp");
+CMD("show tarp blacklisted-adjacencies");
+CMD("show tarp host");
+CMD("show tarp interface");
+CMD("show tarp ldb");
+CMD("show tarp map");
+CMD("show tarp static-adjacencies");
+CMD("show tarp tid-cache");
+CMD("show tarp traffic");
