@@ -1,2 +1,19 @@
 
+struct bgp_community;
+struct bgp_community_list;
+struct bgp_ext_community_list;
+struct bgp_filter_list;
+struct bgp_interface;
+struct bgp_label;
+struct bgp_large_community_list;
+struct bgp_path;
+struct bgp_path_attribute;
+struct bgp_peer;
+struct bgp_peer_group;
+struct bgp_peer_session;
+struct bgp_prefix_list;
+struct bgp_quote_regex;
+struct bgp_regex;
 struct bgp_route;
+struct bgp_route_map;
+struct bgp_update_group;

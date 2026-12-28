@@ -1,0 +1,2 @@
+
+struct webvpn_context;

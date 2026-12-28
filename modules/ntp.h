@@ -1,0 +1,2 @@
+
+struct ntp_association;

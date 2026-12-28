@@ -1,0 +1,2 @@
+
+struct wccp_interface;

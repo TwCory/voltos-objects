@@ -1,0 +1,2 @@
+
+struct snmp_community;

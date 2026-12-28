@@ -1,0 +1,2 @@
+
+struct bgmp_interface;

@@ -1,0 +1,2 @@
+
+struct appfw_policy;

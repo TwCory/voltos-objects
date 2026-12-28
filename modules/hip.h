@@ -1,0 +1,2 @@
+
+struct hip_interface;

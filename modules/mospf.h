@@ -1,0 +1,2 @@
+
+struct mospf_interface;

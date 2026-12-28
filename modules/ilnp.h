@@ -1,0 +1,2 @@
+
+struct ilnp_interface;
