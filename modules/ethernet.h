@@ -1,0 +1,2 @@
+
+struct eth_device;

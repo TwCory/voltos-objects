@@ -14,13 +14,5 @@ struct aaa_session;
 struct aaa_user;
 struct aaa_user_profile;
 
-struct auth_interface;
-struct auth_registration;
-struct auth_session;
-
-struct authz_list;
-struct authz_subscriber_service;
-struct authz_template;
-
 struct nas_port;
 struct nas_station;

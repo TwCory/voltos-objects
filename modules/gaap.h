@@ -1,0 +1,2 @@
+
+struct gaap_interface;

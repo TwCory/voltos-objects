@@ -1,0 +1,4 @@
+
+struct voip_ingress_translation_profile;
+struct voip_ingress_translation_rule;
+struct voip_trunk_group;

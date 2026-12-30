@@ -1,0 +1,2 @@
+
+struct bridge_domain;

@@ -1,0 +1,2 @@
+
+struct xtagatm_interface;

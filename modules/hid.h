@@ -1,0 +1,2 @@
+
+struct hid_device;

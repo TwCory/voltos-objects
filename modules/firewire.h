@@ -1,0 +1,2 @@
+
+struct firewire_device;

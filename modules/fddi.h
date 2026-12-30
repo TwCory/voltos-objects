@@ -1,0 +1,2 @@
+
+struct fddi_device;

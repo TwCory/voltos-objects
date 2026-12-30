@@ -1,0 +1,2 @@
+
+struct gsmp_interface;

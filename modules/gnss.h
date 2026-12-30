@@ -1,0 +1,2 @@
+
+struct gnss_device;

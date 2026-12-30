@@ -5,3 +5,5 @@ struct nhrp_nhs;
 struct nhrp_registration;
 struct nhrp_route;
 struct nhrp_shortcut;
+
+void nhrp_init();

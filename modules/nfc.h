@@ -1,0 +1,2 @@
+
+struct nfc_device;

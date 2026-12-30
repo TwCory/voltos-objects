@@ -1,0 +1,21 @@
+
+struct abqlock;
+struct bit_spinlock;
+struct dc_lock;
+struct hw_spinlock;
+struct local_lock;
+struct local_trylock;
+struct lockref;
+struct mcslock;
+struct mutex;
+struct osq_lock;
+struct pflock;
+struct rmlock;
+struct rtmutex;
+struct rwlock;
+struct rwsemaphore;
+struct semaphore;
+struct seqlock;
+struct spinlock;
+struct ticketlock;
+struct ww_mutex;

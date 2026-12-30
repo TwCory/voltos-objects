@@ -1,0 +1,2 @@
+
+struct hippi_device;

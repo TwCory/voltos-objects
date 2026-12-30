@@ -1,0 +1,2 @@
+
+struct lorawan_device;

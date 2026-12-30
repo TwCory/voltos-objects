@@ -1,0 +1,2 @@
+
+struct arcnet_device;

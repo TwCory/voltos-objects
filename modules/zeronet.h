@@ -1,0 +1,2 @@
+
+struct zeronet_interface;

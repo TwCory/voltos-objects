@@ -1,0 +1,2 @@
+
+struct xdp_interface;

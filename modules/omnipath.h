@@ -1,0 +1,2 @@
+
+struct opa_device;

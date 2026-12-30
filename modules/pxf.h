@@ -1,0 +1,2 @@
+
+struct pxf_device;

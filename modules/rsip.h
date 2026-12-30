@@ -1,0 +1,2 @@
+
+struct rsip_interface;

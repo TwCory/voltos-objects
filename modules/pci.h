@@ -1,0 +1,2 @@
+
+struct pci_device;

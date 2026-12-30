@@ -1,0 +1,2 @@
+
+struct fc_device;

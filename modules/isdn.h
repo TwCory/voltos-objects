@@ -1,0 +1,2 @@
+
+struct isdn_device;
